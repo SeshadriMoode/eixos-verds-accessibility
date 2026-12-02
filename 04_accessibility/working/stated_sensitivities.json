@@ -1,0 +1,126 @@
+{
+  "off_axis_n": 1052,
+  "distribution_locked": {
+    "car15_x100": {
+      "n": 1052,
+      "median": 0.0,
+      "p5": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "n_neg": 10,
+      "n_lt_0p25": 1,
+      "n_lt_0p5": 1,
+      "n_lt_1": 0,
+      "min": -0.802
+    },
+    "car15_drop": {
+      "n": 1052,
+      "median": -0.105,
+      "p5": -0.11,
+      "p25": -0.106,
+      "p75": -0.105,
+      "p95": -0.104,
+      "n_neg": 1033,
+      "n_lt_0p25": 5,
+      "n_lt_0p5": 1,
+      "n_lt_1": 0,
+      "min": -1.0
+    },
+    "car15_turn15": {
+      "n": 1052,
+      "median": 0.0,
+      "p5": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p95": 0.0,
+      "n_neg": 32,
+      "n_lt_0p25": 6,
+      "n_lt_0p5": 1,
+      "n_lt_1": 1,
+      "min": -1.937
+    },
+    "hansen_0.05": {
+      "n": 1052,
+      "median": -0.018,
+      "p5": -0.035,
+      "p25": -0.027,
+      "p75": -0.016,
+      "p95": -0.013,
+      "n_neg": 1035,
+      "n_lt_0p25": 10,
+      "n_lt_0p5": 6,
+      "n_lt_1": 4,
+      "min": -2.675
+    }
+  },
+  "egress_caps": {
+    "n": 15,
+    "median_m": 71.1,
+    "max_m": 97.0,
+    "min_m": 48.8,
+    "n_over_100": 0,
+    "n_over_200": 0,
+    "note": "All 15 snaps sit below 100 m, so 100 m and 300 m return the same connectors as 200 m."
+  },
+  "parallels_x1.2": {
+    "graph": {
+      "n_edges": 1533,
+      "directed_km": 32.47,
+      "factor": 1.2
+    },
+    "off_car15": {
+      "n": 1052,
+      "median_pct": 0.0,
+      "p5": -1.33,
+      "p95": 0.0,
+      "n_neg": 359,
+      "n_lt_0p25": 207,
+      "n_lt_0p5": 155,
+      "n_lt_1": 85,
+      "min_pct": -3.398
+    }
+  },
+  "speed_policy_30_40": {
+    "eixample_barris": 6,
+    "district_key": "nom_districte",
+    "n_eixample_capped": 7688,
+    "n_secondary_capped": 11210,
+    "off_car15": {
+      "n": 1052,
+      "median_pct": 0.0,
+      "p5": -0.109,
+      "p95": 0.0,
+      "n_neg": 62,
+      "n_lt_0p25": 16,
+      "n_lt_0p5": 4,
+      "n_lt_1": 2,
+      "min_pct": -4.476
+    }
+  },
+  "turns_through_cos_0.9": {
+    "pre": {
+      "through_cos": 0.9,
+      "n_turn_links": 66310,
+      "n_dual_links": 169079
+    },
+    "post": {
+      "through_cos": 0.9,
+      "n_turn_links": 66310,
+      "n_dual_links": 169079
+    },
+    "off_car15": {
+      "n": 1052,
+      "median_pct": 0.0,
+      "p5": 0.0,
+      "p95": 0.0,
+      "n_neg": 42,
+      "n_lt_0p25": 10,
+      "n_lt_0p5": 4,
+      "n_lt_1": 2,
+      "min_pct": -1.965
+    },
+    "through_cos_primary": 0.8,
+    "turn_s": 15.0
+  }
+}
